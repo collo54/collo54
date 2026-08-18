@@ -43,7 +43,7 @@ I specialize in bridging modern Flutter architectures with low-level native Andr
 
 ## AI & LLM Orchestration
 
-- Gemini 1.5 Flash
+- Gemini ADK agents
 - ElevenLabs Voice Agents
 - Natural Language-to-SQL Pipelines
 - Multimodal Media Analysis
