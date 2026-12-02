@@ -1,5 +1,5 @@
 # Collins Mutugi  
-### Senior Mobile System Architect | Flutter • Native • AI
+### Mobile System Architect | Flutter • Native • AI
 
 <p align="left">
   <a href="mailto:mutugicollins54@gmail.com">
@@ -15,7 +15,7 @@
 
 ## 👋 About Me
 
-I am a **Senior Mobile System Architect** with 5+ years of experience building scalable cross-platform applications, AI-powered mobile systems, and cloud-integrated media infrastructure.
+I am a **Mobile System Architect** with 5+ years of experience building scalable cross-platform applications, AI-powered mobile systems, and cloud-integrated media infrastructure.
 
 I specialize in bridging modern Flutter architectures with low-level native Android/iOS functionality while integrating generative AI into production-ready mobile platforms.
 
